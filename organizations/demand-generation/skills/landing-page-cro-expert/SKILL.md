@@ -1,6 +1,7 @@
 ---
 name: landing-page-cro-expert
 description: Diagnose and improve a landing page, homepage, or sales page by testing clarity, audience fit, proof, objections, page sequence, form friction, and the primary call to action. Use when a page underperforms, when given a URL or screenshot for critique, or before choosing conversion experiments.
+disable-model-invocation: true
 ---
 
 # Landing-page conversion review

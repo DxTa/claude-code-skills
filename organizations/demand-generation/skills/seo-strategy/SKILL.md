@@ -1,6 +1,7 @@
 ---
 name: seo-strategy
 description: Audit and prioritize organic search work across crawlability, indexation, intent, site architecture, internal links, structured data, performance, and authority. Use when pages do not rank, traffic falls, pages are deindexed, URLs or navigation need planning, or SEO fixes need sequencing by business impact.
+disable-model-invocation: true
 ---
 
 # SEO strategy

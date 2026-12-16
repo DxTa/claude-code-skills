@@ -1,6 +1,7 @@
 ---
 name: capacity-and-demand-planning
 description: Match staffing, service, fulfillment, or operational-system capacity to expected demand, queues, variability, and bottlenecks before deciding to add resources.
+disable-model-invocation: true
 ---
 
 # Capacity and demand planning

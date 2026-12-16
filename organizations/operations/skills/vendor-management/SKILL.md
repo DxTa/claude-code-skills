@@ -1,6 +1,7 @@
 ---
 name: vendor-management
 description: Evaluate, onboard, manage, renew, or exit a supplier using requirements, operational terms, performance evidence, concentration risk, and a usable transition path.
+disable-model-invocation: true
 ---
 
 # Vendor management

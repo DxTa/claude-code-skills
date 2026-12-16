@@ -1,6 +1,7 @@
 ---
 name: content-strategy
 description: "Choose content territory, audience, format mix, cadence, platforms, and business outcomes. Use when setting content direction; use chief-content-officer for production operations and marketing-campaign-planner for a bounded launch."
+disable-model-invocation: true
 ---
 
 # Content strategy

@@ -1,6 +1,7 @@
 ---
 name: lifecycle-messaging
 description: Design behavior-triggered email and SMS programs for onboarding, activation, nurture, retention, re-engagement, and transactional events. Use when creating or repairing sequences, choosing timing and segmentation, diagnosing opens, clicks, conversion, opt-outs, or deliverability.
+disable-model-invocation: true
 ---
 
 # Lifecycle messaging

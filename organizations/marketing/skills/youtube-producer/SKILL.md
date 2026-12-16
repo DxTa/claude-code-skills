@@ -1,6 +1,7 @@
 ---
 name: youtube-producer
 description: "Use to plan and package long-form YouTube content at channel level: topic selection, titles, thumbnails, opening, chapters, editing direction, retention diagnosis, and sustainable channel promise; use video-content for a single cross-platform video."
+disable-model-invocation: true
 ---
 
 # YouTube producer

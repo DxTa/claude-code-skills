@@ -1,6 +1,7 @@
 ---
 name: support-operations
 description: Design or diagnose support channels, queues, routing, staffing, service levels, quality review, and cost per contact. Use when setting up support, sizing coverage, reducing backlog, renegotiating service commitments, choosing automation, or investigating poor resolution quality.
+disable-model-invocation: true
 ---
 
 # Support operations

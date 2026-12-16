@@ -1,6 +1,7 @@
 ---
 name: video-content
 description: "Use to plan, script, package, or diagnose short- or long-form video across a named platform, including title, thumbnail, opening, retention structure, editing notes, and derivatives; use YouTube producer for channel-level long-form strategy."
+disable-model-invocation: true
 ---
 
 # Video content

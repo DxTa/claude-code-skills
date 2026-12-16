@@ -1,6 +1,7 @@
 ---
 name: marketing-planning
 description: "Use for quarterly, annual, or budget-level marketing plans that prioritize a growth constraint, segments, channel investment, sequencing, measurement, and kill criteria; use campaign planning for one bounded launch."
+disable-model-invocation: true
 ---
 
 # Marketing planning

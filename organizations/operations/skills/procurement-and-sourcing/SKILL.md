@@ -1,6 +1,7 @@
 ---
 name: procurement-and-sourcing
 description: Define a purchase need, run or assess competitive sourcing, compare total cost and supplier risk, and prepare a recommendation before contract signature.
+disable-model-invocation: true
 ---
 
 # Procurement and sourcing

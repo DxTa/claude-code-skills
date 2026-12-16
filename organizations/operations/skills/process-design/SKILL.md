@@ -1,6 +1,7 @@
 ---
 name: process-design
 description: Map and improve a recurring operational process by measuring touch time, elapsed time, waits, rework, handoffs, controls, and automation opportunities.
+disable-model-invocation: true
 ---
 
 # Process design

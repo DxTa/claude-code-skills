@@ -1,6 +1,7 @@
 ---
 name: social-post-craft
 description: "Use to draft, adapt, or review a social post for a named platform and audience, with one idea, a visible opening, evidence, accessible formatting, and required disclosure; do not optimize for engagement through deception or unauthorized reuse."
+disable-model-invocation: true
 ---
 
 # Social post craft

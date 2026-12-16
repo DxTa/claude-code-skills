@@ -1,6 +1,7 @@
 ---
 name: service-desk
 description: Design or improve IT service-desk intake, triage, priority, escalation, knowledge, and service metrics for incidents and requests.
+disable-model-invocation: true
 ---
 
 # Service desk

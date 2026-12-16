@@ -1,6 +1,7 @@
 ---
 name: customer-research
 description: "Use when a positioning, launch, retention, conversion, or product decision lacks reliable customer evidence; plan interviews, surveys, win-loss work, message tests, or synthesis without leading participants or exposing their data."
+disable-model-invocation: true
 ---
 
 # Customer research

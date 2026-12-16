@@ -1,6 +1,7 @@
 ---
 name: voice-of-customer
 description: Turn customer conversations, surveys, churn reasons, interviews, reviews, and product behavior into prioritized themes with owners and closed feedback loops. Use when creating a customer feedback program, interpreting CSAT or NPS, deciding which feedback deserves action, or fixing a collection process that produces no change.
+disable-model-invocation: true
 ---
 
 # Voice of customer

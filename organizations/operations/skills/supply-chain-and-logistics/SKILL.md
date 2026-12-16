@@ -1,6 +1,7 @@
 ---
 name: supply-chain-and-logistics
 description: Plan inventory, lead times, fulfillment, supplier alternatives, and supply risk when stockouts, excess stock, unreliable delivery, or concentration threaten operations.
+disable-model-invocation: true
 ---
 
 # Supply chain and logistics

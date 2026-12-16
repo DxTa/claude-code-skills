@@ -1,6 +1,7 @@
 ---
 name: data-engineering
 description: Design, operate, and debug reliable data pipelines covering ingestion, transformation, orchestration, late data, idempotent recovery, and data-quality checks. Use when building a batch or streaming pipeline, investigating changed numbers, or preventing stale or duplicated data from reaching reports.
+disable-model-invocation: true
 ---
 
 # Data engineering

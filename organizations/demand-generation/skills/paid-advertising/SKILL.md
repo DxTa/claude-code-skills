@@ -1,6 +1,7 @@
 ---
 name: paid-advertising
 description: Plan, launch, measure, and optimize paid search, social, and display campaigns using verified conversion tracking, intent-based structure, creative testing, budget limits, and downstream customer quality. Use when setting up campaigns, diagnosing acquisition cost, reallocating spend, or deciding whether to scale or stop a channel.
+disable-model-invocation: true
 ---
 
 # Paid advertising

@@ -1,6 +1,7 @@
 ---
 name: app-store-optimization
 description: Improve an iOS App Store or Google Play listing's search visibility and install conversion through metadata, keyword coverage, screenshots, ratings, reviews, and controlled tests. Use when auditing a listing, preparing a launch, diagnosing low impressions or installs, or planning store experiments.
+disable-model-invocation: true
 ---
 
 # App store optimization

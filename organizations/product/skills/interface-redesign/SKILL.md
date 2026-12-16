@@ -1,6 +1,7 @@
 ---
 name: interface-redesign
 description: Improve an existing interface by auditing real tasks, separating structural from visual problems, and sequencing high-impact changes. Use this when a product feels dated or generic, a redesign is proposed, or you need to choose restyling over rebuilding.
+disable-model-invocation: true
 ---
 
 # Interface redesign

@@ -1,6 +1,7 @@
 ---
 name: positioning-and-messaging
 description: "Use before a campaign, launch, site rewrite, or segment change when buyers misunderstand the product or channels tell different stories; establish the audience, alternative, value, frame, proof, and message boundaries."
+disable-model-invocation: true
 ---
 
 # Positioning and messaging

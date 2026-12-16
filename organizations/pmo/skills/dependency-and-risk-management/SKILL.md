@@ -1,6 +1,7 @@
 ---
 name: dependency-and-risk-management
 description: Make cross-team delivery risks and dependencies actionable with owners, commitments, decision dates, mitigations, contingencies, and escalation. Use this to build or clean a delivery risk register, manage handoffs, or recover risks before they become incidents.
+disable-model-invocation: true
 ---
 
 # Dependency and risk management

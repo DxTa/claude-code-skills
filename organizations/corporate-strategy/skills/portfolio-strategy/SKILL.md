@@ -1,6 +1,7 @@
 ---
 name: portfolio-strategy
 description: Compare products, business lines, markets, or initiatives competing for limited capital and attention. Use to prepare a portfolio review, choose what to fund or hold, evaluate entry or exit, or expose cross-subsidies and marginal-return tradeoffs.
+disable-model-invocation: true
 ---
 
 # Portfolio strategy

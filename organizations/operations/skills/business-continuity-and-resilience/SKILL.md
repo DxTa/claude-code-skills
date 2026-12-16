@@ -1,6 +1,7 @@
 ---
 name: business-continuity-and-resilience
 description: Run a business-impact analysis, set recovery objectives, create or exercise continuity plans, or assess disruption from a supplier, site, system, or people dependency.
+disable-model-invocation: true
 ---
 
 # Business continuity and resilience

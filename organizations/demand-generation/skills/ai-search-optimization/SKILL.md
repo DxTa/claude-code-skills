@@ -1,6 +1,7 @@
 ---
 name: ai-search-optimization
 description: Improve how a company, product, or fact is retrieved and represented in AI-generated answers through self-contained pages, explicit facts, structured content, source attribution, and citation monitoring. Use when AI answers omit or misstate a brand, when creating retrieval-oriented content, or when adapting SEO for answer engines.
+disable-model-invocation: true
 ---
 
 # AI search optimization

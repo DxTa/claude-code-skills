@@ -1,6 +1,7 @@
 ---
 name: strategic-alliances
 description: Evaluate and structure partnerships that add capability, distribution, or market access, including integrations, channel agreements, OEM deals, and joint ventures. Use when choosing partner-versus-build-or-buy, defining alliance terms, or recovering a stalled strategic partnership; use marketing partnership skills for audience campaigns.
+disable-model-invocation: true
 ---
 
 # Strategic alliances

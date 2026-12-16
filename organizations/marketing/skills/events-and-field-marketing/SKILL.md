@@ -1,6 +1,7 @@
 ---
 name: events-and-field-marketing
 description: "Use to evaluate or plan conferences, trade shows, webinars, dinners, workshops, and field programs with a stated audience, goal, fully loaded cost, follow-up plan, and honest attribution; do not treat attendance alone as pipeline."
+disable-model-invocation: true
 ---
 
 # Events and field marketing

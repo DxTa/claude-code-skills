@@ -1,6 +1,7 @@
 ---
 name: listing-distribution
 description: Plan and maintain product presence in buyer-used directories, review sites, marketplaces, launch platforms, comparison pages, and alternative pages. Use when preparing a listing campaign, choosing worthwhile destinations, assembling reusable listing assets, or correcting stale public product information.
+disable-model-invocation: true
 ---
 
 # Listing distribution

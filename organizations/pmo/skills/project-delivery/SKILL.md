@@ -1,6 +1,7 @@
 ---
 name: project-delivery
 description: Plan and recover one bounded project through written scope exclusions, range estimates, schedule and critical-path analysis, deliverable tracking, and explicit re-baselining. Use this for a project plan, schedule challenge, progress review, or late-project recovery.
+disable-model-invocation: true
 ---
 
 # Project delivery

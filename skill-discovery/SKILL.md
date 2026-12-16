@@ -1,17 +1,13 @@
 ---
 name: skill-discovery
-description: Proactively find and load the skills a task needs. Run at the start of each new task, at each phase change (plan, implement, debug, review, done), and when a domain term appears that no visible skill covers. Searches the skill index cheaply; never loads the whole index.
+description: Find and load a skill when a task enters a domain that no visible skill covers. Searches the skill index cheaply; never loads the whole index.
 ---
 
 # Skill Discovery
 
 ## When to Run
 
-- Start of each new task.
-- Each phase change: plan, implement, debug, review, verify, done.
-- A domain term appears (AWS, perf, GRC, compliance, data, marketing) and no visible skill covers it.
-- Not on every turn. Within one phase, keep the current selection, except for a newly uncovered concern: search for it at once.
-- Subagents: this text is preloaded. Start at Search Cheaply.
+A task enters a domain (AWS, perf, GRC, compliance, data, marketing) that no visible skill covers. Many skills are hidden from the system prompt and only this index finds them. Within one task, keep the current selection unless a new concern appears.
 
 ## Search Cheaply
 
@@ -51,20 +47,6 @@ command find -H "$HOME/.pi/agent/skills" -name SKILL.md -path "*<keyword>*" | he
 1. Read each chosen SKILL.md fully with `read`. Path: `$HOME/.pi/agent/skills/<path column>`.
 2. Follow its `Never` rules, routing boundaries, and referenced files.
 3. Stop loading when the phase is covered.
-
-## Report
-
-One line:
-
-- `Skills: <primary>; +<secondary>, <secondary>`
-- `Skills: none fit (<query>)`, then continue with normal tools.
-
-## Self-Reflect at Each Phase Change
-
-Answer both in one line each before the next phase:
-
-1. Did a loaded skill change any action? No: drop it.
-2. Is a concern uncovered now? Yes: search for that concern only.
 
 ## Keyword Map
 

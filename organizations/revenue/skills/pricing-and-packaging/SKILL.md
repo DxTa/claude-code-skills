@@ -1,6 +1,7 @@
 ---
 name: pricing-and-packaging
 description: Design and evaluate pricing metrics, tiers, offers, upgrade surfaces, and price changes using customer value and measurable commercial evidence. Use this when setting prices, restructuring packages, testing paywalls, or assessing a monetization change.
+disable-model-invocation: true
 ---
 
 # Pricing and packaging

@@ -1,6 +1,7 @@
 ---
 name: behavioral-marketing
 description: "Use when a marketing or product decision appears blocked by choice friction, framing, defaults, attention, or perceived risk; build ethical, evidence-based behavior hypotheses and tests, not psychological diagnoses or coercive persuasion."
+disable-model-invocation: true
 ---
 
 # Behavioral marketing

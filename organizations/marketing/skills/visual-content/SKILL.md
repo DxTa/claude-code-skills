@@ -1,6 +1,7 @@
 ---
 name: visual-content
 description: "Use to turn a specific message, relationship, process, comparison, or dataset into an accessible visual asset for a named surface; include generation prompts only as briefs and do not fabricate data or use unlicensed imagery."
+disable-model-invocation: true
 ---
 
 # Visual content

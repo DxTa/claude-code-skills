@@ -1,6 +1,7 @@
 ---
 name: sales-enablement
 description: Create and maintain sales assets that address observed deal friction, including decks, one-pagers, demos, objection handling, battlecards, and case studies. Use this when deals stall at a known step, a seller needs live collateral, or existing material is not converting.
+disable-model-invocation: true
 ---
 
 # Sales enablement

@@ -1,6 +1,7 @@
 ---
 name: revenue-operations
 description: Define and operate revenue-process mechanics including lifecycle stages, lead routing, CRM hygiene, handoffs, pipeline reporting, and forecast discipline. Use this to repair marketing-to-sales handoff, clean CRM data, design routing, or improve forecast trust.
+disable-model-invocation: true
 ---
 
 # Revenue operations

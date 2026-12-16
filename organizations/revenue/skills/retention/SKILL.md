@@ -1,6 +1,7 @@
 ---
 name: retention
 description: Diagnose and reduce voluntary and involuntary churn through payment recovery, cancellation experience, at-risk signals, and product or service interventions. Use this when churn rises, cancellations are unexplained, failed payments cause loss, or a win-back flow needs evidence.
+disable-model-invocation: true
 ---
 
 # Retention

@@ -1,6 +1,7 @@
 ---
 name: visual-reference-generation
 description: Turn a product brief into concrete visual reference directions for web or mobile before implementation. Use this when stakeholders need to compare layouts, a verbal brief is ambiguous, or developers need a target for a screen or flow.
+disable-model-invocation: true
 ---
 
 # Visual reference generation

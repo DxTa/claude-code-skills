@@ -1,6 +1,7 @@
 ---
 name: programmatic-seo
 description: Assess and build search-targeted page sets from a validated query pattern, reliable dataset, useful template, and scalable internal linking. Use when considering location, comparison, integration, or use-case pages at scale, or when auditing thin, stale, orphaned programmatic pages.
+disable-model-invocation: true
 ---
 
 # Programmatic SEO

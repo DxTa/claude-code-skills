@@ -1,6 +1,7 @@
 ---
 name: scenario-planning
 description: Make a plan resilient to material uncertainty by separating known conditions from load-bearing unknowns, constructing coherent futures, and defining response triggers. Use before an irreversible commitment or when market, regulatory, supply, or technology conditions could change the plan.
+disable-model-invocation: true
 ---
 
 # Scenario planning

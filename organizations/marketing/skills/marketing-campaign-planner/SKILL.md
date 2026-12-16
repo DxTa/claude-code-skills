@@ -1,6 +1,7 @@
 ---
 name: marketing-campaign-planner
 description: "Use for a bounded launch or multi-channel campaign with one audience promise, objective, end date, asset plan, sequence, and fallback; use marketing-planning for ongoing programs and budget cycles."
+disable-model-invocation: true
 ---
 
 # Marketing campaign planner

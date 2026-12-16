@@ -1,6 +1,7 @@
 ---
 name: prompt-optimizer
 description: Improves prompts by diagnosing underspecification, conflicting constraints, output shape, evaluation criteria, and model-specific behavior. Use when an AI task is inconsistent, a reusable prompt needs design, or a prompt must move between models; do not use to guarantee model behavior or to make consequential changes without human review.
+disable-model-invocation: true
 ---
 
 # Prompt optimizer

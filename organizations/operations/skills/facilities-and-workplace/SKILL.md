@@ -1,6 +1,7 @@
 ---
 name: facilities-and-workplace
 description: Plan or operate office and hybrid workplaces, including space use, leases, safety, accessibility, office services, and facilities incidents.
+disable-model-invocation: true
 ---
 
 # Facilities and workplace

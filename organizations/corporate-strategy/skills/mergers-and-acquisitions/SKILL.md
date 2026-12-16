@@ -1,6 +1,7 @@
 ---
 name: mergers-and-acquisitions
 description: Structure an acquisition or divestiture analysis from thesis through target screening, diligence questions, valuation scenarios, and integration planning. Use when comparing build-versus-buy, reviewing a target, preparing diligence, or planning post-close execution.
+disable-model-invocation: true
 ---
 
 # Mergers and acquisitions

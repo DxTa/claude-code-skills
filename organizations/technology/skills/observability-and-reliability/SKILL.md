@@ -1,6 +1,7 @@
 ---
 name: observability-and-reliability
 description: Designs useful telemetry, alerting, service objectives, on-call readiness, and blameless reliability learning. Use when instrumenting a service, reducing alert fatigue, setting SLOs or error budgets, preparing operations, or reviewing an incident; do not use to change production telemetry or reliability policy without its owner.
+disable-model-invocation: true
 ---
 
 # Observability and reliability

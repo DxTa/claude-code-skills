@@ -1,6 +1,7 @@
 ---
 name: brand-voice
 description: "Use before drafting recurring brand or client content when voice is undefined, inconsistent, or generic; derive usable writing rules from permitted samples or approved choices, without impersonating a person or inventing personal experience."
+disable-model-invocation: true
 ---
 
 # Brand voice

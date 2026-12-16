@@ -1,6 +1,7 @@
 ---
 name: escalation-management
 description: Triage and recover a customer issue beyond normal support through impact-based severity, named ownership, communication cadence, executive briefing, and post-incident learning. Use during a customer-affecting outage, leadership escalation, at-risk account, or relationship repair after service failure.
+disable-model-invocation: true
 ---
 
 # Escalation management

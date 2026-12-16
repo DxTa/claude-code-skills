@@ -1,6 +1,7 @@
 ---
 name: service-level-management
 description: Define, measure, negotiate, or remediate service levels and SLAs using customer-relevant measures, realistic targets, clear exclusions, and breach handling.
+disable-model-invocation: true
 ---
 
 # Service-level management

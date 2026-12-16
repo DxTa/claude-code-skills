@@ -1,6 +1,7 @@
 ---
 name: marketing-copywriting
 description: "Use to draft, rewrite, or review marketing copy for a specific surface when audience, action, objection, evidence, channel, and approval constraints are known; do not use it to invent proof or settle positioning by rhetoric."
+disable-model-invocation: true
 ---
 
 # Marketing copywriting

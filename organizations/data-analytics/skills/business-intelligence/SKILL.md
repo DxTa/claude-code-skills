@@ -1,6 +1,7 @@
 ---
 name: business-intelligence
 description: Build decision-oriented reports, metric trees, dashboards, and governed self-service analytics. Use when selecting measures, designing a dashboard, creating a reporting framework, exposing trusted datasets, or diagnosing unused or disputed reporting.
+disable-model-invocation: true
 ---
 
 # Business intelligence

@@ -1,6 +1,7 @@
 ---
 name: public-relations
 description: "Use to assess newsworthiness, prepare earned-media outreach, brief a spokesperson, plan an announcement, or coordinate an accurate crisis response; do not fabricate a story, promise coverage, or disclose confidential information."
+disable-model-invocation: true
 ---
 
 # Public relations

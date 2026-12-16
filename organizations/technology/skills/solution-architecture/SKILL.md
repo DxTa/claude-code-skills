@@ -1,6 +1,7 @@
 ---
 name: solution-architecture
 description: Makes system-architecture choices explicit through quality attributes, boundaries, options, trade-offs, and durable decision records. Use for a new system or major component, a boundary review, a build-versus-buy choice, or an architecture decision record; do not use to approve another team's design or modify an owned repository without its human owner.
+disable-model-invocation: true
 ---
 
 # Solution architecture

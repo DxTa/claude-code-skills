@@ -1,6 +1,7 @@
 ---
 name: outbound-prospecting
 description: Build and test targeted outbound prospecting with qualification signals, concise outreach, coordinated follow-up, and deliverability safeguards. Use this to define a prospect list, write or repair a cold sequence, qualify a segment, or diagnose poor outbound replies.
+disable-model-invocation: true
 ---
 
 # Outbound prospecting

@@ -1,6 +1,7 @@
 ---
 name: newsletter-writer
 description: "Use to draft or revise an opted-in newsletter or marketing email with a defined reader job, subject/preview, readable structure, voice, and single CTA; use lifecycle-messaging for automated behavioral sequences."
+disable-model-invocation: true
 ---
 
 # Newsletter writer

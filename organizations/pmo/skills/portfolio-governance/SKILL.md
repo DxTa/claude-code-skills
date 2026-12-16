@@ -1,6 +1,7 @@
 ---
 name: portfolio-governance
 description: Govern competing initiatives through a common intake, capacity-based prioritization, stage gates, resource contention decisions, and explicit stopping. Use this when choosing what to start, pause, fund, sequence, or stop across a portfolio.
+disable-model-invocation: true
 ---
 
 # Portfolio governance

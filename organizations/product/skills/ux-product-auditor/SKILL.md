@@ -1,6 +1,7 @@
 ---
 name: ux-product-auditor
 description: Audit a website, app, onboarding flow, or product task for usability and conversion problems with evidence, severity, business consequence, and prioritized fixes. Use this to diagnose drop-off, activation friction, trust issues, accessibility barriers, or unclear product flows.
+disable-model-invocation: true
 ---
 
 # UX and product audit

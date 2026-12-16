@@ -1,6 +1,7 @@
 ---
 name: lead-capture
 description: Design ethical lead magnets, free tools, forms, popups, and gated content that exchange a useful next step for permission to follow up. Use when increasing qualified contacts, deciding what to gate, planning a calculator or assessment, or reducing form and overlay abandonment.
+disable-model-invocation: true
 ---
 
 # Lead capture

@@ -1,6 +1,7 @@
 ---
 name: ai-workflow-architect
 description: Selects and designs bounded AI automations and agent workflows by comparing value, stability, failure visibility, tools, and human approval points. Use when automating a repeated process, connecting tools or agents, or auditing an unreliable automation; do not use to authorize production changes or replace accountable process owners.
+disable-model-invocation: true
 ---
 
 # AI workflow architect

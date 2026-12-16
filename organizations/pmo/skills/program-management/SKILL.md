@@ -1,6 +1,7 @@
 ---
 name: program-management
 description: Coordinate a multi-team program around one measurable outcome, committed date, dependencies, risks, status, and decisions. Use this to set up or recover cross-functional work, sequence integration, or escalate a program that is slipping.
+disable-model-invocation: true
 ---
 
 # Program management

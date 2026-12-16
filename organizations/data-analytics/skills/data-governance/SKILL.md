@@ -1,6 +1,7 @@
 ---
 name: data-governance
 description: Establish dataset ownership, metric definitions, quality checks, access purpose, lineage, and safe deprecation. Use when teams report different numbers, no source of truth is known, a dataset needs wider access, quality is unreliable, or data should be retired without breaking unseen consumers.
+disable-model-invocation: true
 ---
 
 # Data governance

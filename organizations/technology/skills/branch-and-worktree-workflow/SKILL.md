@@ -1,6 +1,7 @@
 ---
 name: branch-and-worktree-workflow
 description: Plans isolated Git branch or worktree use for independent changes and clean integration. Use when parallel efforts, long-running work, rebasing, merging, or review preparation could disturb a repository; do not use to rewrite another person's history or bypass repository ownership and review policy.
+disable-model-invocation: true
 ---
 
 # Branch and worktree workflow

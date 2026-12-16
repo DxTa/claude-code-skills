@@ -1,6 +1,7 @@
 ---
 name: marketing-analytics
 description: Plan, audit, and interpret marketing measurement through event schemas, consent-aware tracking, attribution, experiments, and decision-focused reporting. Use when instrumenting a site or funnel, reconciling analytics tools, evaluating channel performance, or deciding whether a campaign caused incremental demand.
+disable-model-invocation: true
 ---
 
 # Marketing analytics

@@ -1,6 +1,7 @@
 ---
 name: self-service-and-knowledge
 description: Improve customer help content, in-product guidance, and knowledge-base findability so people can complete a task without contacting support. Use to plan or audit a help center, interpret failed searches, reduce avoidable contacts, or choose between documentation and a product fix.
+disable-model-invocation: true
 ---
 
 # Self-service and knowledge

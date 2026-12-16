@@ -1,6 +1,7 @@
 ---
 name: benefits-realization
 description: Track whether approved work produces its promised business value after delivery. Use this to define measurable benefits, establish a baseline, assign post-launch ownership, or run a non-punitive benefits review.
+disable-model-invocation: true
 ---
 
 # Benefits realization

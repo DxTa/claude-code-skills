@@ -1,6 +1,7 @@
 ---
 name: activation
 description: Improve the path from signup to a user's first meaningful value through onboarding, time-to-value, and funnel diagnosis. Use this when signups fail to become active users, onboarding is too long, or the first-value action is undefined.
+disable-model-invocation: true
 ---
 
 # Activation

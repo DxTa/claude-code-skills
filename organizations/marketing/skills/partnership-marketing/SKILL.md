@@ -1,6 +1,7 @@
 ---
 name: partnership-marketing
 description: "Use to evaluate or structure co-marketing, creator, affiliate, or community programs where another party contributes audience or trust; require audience evidence, mutual value, disclosure, consent, ownership, and attribution terms."
+disable-model-invocation: true
 ---
 
 # Partnership marketing

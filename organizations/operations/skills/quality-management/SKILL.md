@@ -1,6 +1,7 @@
 ---
 name: quality-management
 description: Define operational quality, prevent or detect defects at the right point, investigate root causes, and design process-level measures and corrective actions.
+disable-model-invocation: true
 ---
 
 # Quality management

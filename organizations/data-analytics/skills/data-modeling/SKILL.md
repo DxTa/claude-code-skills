@@ -1,6 +1,7 @@
 ---
 name: data-modeling
 description: Design warehouse and semantic-layer structures with explicit grain, raw-to-staging-to-mart separation, dimensional history, executable metrics, and query-aware performance choices. Use when modeling a source, restructuring tables, defining a metric layer, or debugging inflated joins and slow analytics queries.
+disable-model-invocation: true
 ---
 
 # Data modeling

@@ -1,6 +1,7 @@
 ---
 name: ai-ml-governance
 description: Assess whether a model or AI feature is appropriate for its intended use through consequence classification, representative evaluation, segment analysis, monitoring, human oversight, documentation, and retirement planning. Use before deploying or materially changing an AI system, when behavior drifts, or when a consequential use needs a governance decision.
+disable-model-invocation: true
 ---
 
 # AI and ML governance

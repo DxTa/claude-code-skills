@@ -1,6 +1,7 @@
 ---
 name: change-and-adoption
 description: Plan adoption of a delivered process, product, or operating change through stakeholder analysis, communication, enablement, and behavior measures. Use this to prepare a rollout, diagnose resistance, recover low usage, or turn deployment into sustained use.
+disable-model-invocation: true
 ---
 
 # Change and adoption

@@ -1,6 +1,7 @@
 ---
 name: referral-programs
 description: Design and evaluate referral, affiliate, and word-of-mouth programs with incentive mechanics, qualifying events, attribution, fraud controls, and retention measurement. Use this to launch or repair a referral channel or decide whether referrals are a credible growth hypothesis.
+disable-model-invocation: true
 ---
 
 # Referral programs
